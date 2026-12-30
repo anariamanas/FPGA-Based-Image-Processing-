@@ -1,0 +1,17 @@
+# Vivado / FPGA build & simulation outputs
+*.runs/
+*.cache/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.gen/
+*.jou
+*.log
+*.str
+*.dmp
+.Xil/
+vivado*.backup.*
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
